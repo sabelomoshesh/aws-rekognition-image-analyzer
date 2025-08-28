@@ -1,0 +1,27 @@
+# Enhanced AWS Rekognition Project Dependencies
+# Core AWS and Image Processing
+boto3>=1.26.0
+botocore>=1.29.0
+
+# Image Processing and Computer Vision
+Pillow>=9.0.0
+opencv-python>=4.7.0
+numpy>=1.21.0
+
+# Data Visualization
+matplotlib>=3.5.0
+
+# Web Framework
+Flask>=2.3.0
+Werkzeug>=2.3.0
+
+# Async and HTTP
+aiohttp>=3.8.0
+
+# Development and Testing (Optional)
+pytest>=7.0.0
+black>=22.0.0
+flake8>=5.0.0
+
+# Production Deployment (Optional)
+gunicorn>=20.1.0
